@@ -1,0 +1,419 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INJ Technologies | Premium Xerox & Laptop Service</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#0a0a0a;
+    color:#ffffff;
+}
+
+.glow{
+    color:#d4af37;
+    text-shadow:0 0 10px rgba(212,175,55,.8);
+}
+
+header{
+    background:#000;
+    text-align:center;
+    padding:25px;
+    border-bottom:2px solid #d4af37;
+}
+
+.header-logo{
+    height:110px;
+    border-radius:12px;
+    border:2px solid #d4af37;
+    box-shadow:0 0 20px rgba(212,175,55,.5);
+}
+
+header h1{
+    margin-top:10px;
+    font-size:34px;
+}
+
+header p{
+    color:#cccccc;
+    margin-top:5px;
+    letter-spacing:2px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+.banner-container{
+    background:#111111;
+    padding:30px;
+    text-align:center;
+}
+
+.main-banner{
+    width:90%;
+    max-width:1100px;
+    border-radius:15px;
+    border:2px solid #d4af37;
+    box-shadow:0 0 30px rgba(212,175,55,.35);
+}
+
+.section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.gray{
+    background:#111111;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#151515;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(212,175,55,.25);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#d4af37;
+    box-shadow:0 10px 30px rgba(212,175,55,.35);
+}
+
+.card h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.card h2{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#cccccc;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.call{
+    background:#d4af37;
+    color:#000;
+}
+
+.whatsapp{
+    background:#25D366;
+    color:white;
+}
+
+form{
+    max-width:550px;
+    margin:auto;
+    background:#151515;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(212,175,55,.25);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #333;
+    background:#0f0f0f;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#d4af37;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#f4d03f;
+}
+
+.float-btn{
+    position:fixed;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    text-align:center;
+    line-height:60px;
+    font-size:28px;
+    text-decoration:none;
+    z-index:999;
+    box-shadow:0 5px 15px rgba(0,0,0,.4);
+}
+
+.f-call{
+    right:20px;
+    bottom:90px;
+    background:#d4af37;
+    color:black;
+}
+
+.f-whatsapp{
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #d4af37;
+    color:#cccccc;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:26px;
+    }
+
+    .header-logo{
+        height:85px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="file:///C:/Users/AMREEN%20AYESHA/Downloads/logo.jpeg"
+alt="INJ Technologies Logo"
+class="header-logo">
+
+<h1 class="glow">★ INJ TECHNOLOGIES ★</h1>
+
+<p>XEROX • PRINT • SALES & SERVICE</p>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#location">Location</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<div class="banner-container">
+
+<img src="file:///C:/Users/AMREEN%20AYESHA/Downloads/banner.png"
+alt="INJ Technologies Banner"
+class="main-banner">
+
+</div>
+
+<section class="section" id="about">
+
+<h2 class="glow">Premium Technology & Digital Services</h2>
+
+<p style="max-width:800px;margin:20px auto;color:#cccccc;">
+Professional Xerox, Printing, Laptop Repair, Online Services,
+Internet Solutions and Ticket Booking under one roof.
+We are committed to quality service, customer satisfaction,
+and affordable pricing.
+</p>
+
+<a href="tel:+918374902850" class="btn call">📞 Call Now</a>
+
+<a href="https://wa.me/918374902850" class="btn whatsapp">💬 WhatsApp</a>
+
+</section>
+
+<div class="container" id="services">
+
+<div class="grid">
+
+<div class="card">
+<h1>🖨️</h1>
+<h2>Xerox & Printing</h2>
+<p>
+Colour Xerox, Black & White Xerox,
+Resume Printing, Project Printing,
+Lamination and Documentation Services.
+</p>
+</div>
+
+<div class="card">
+<h1>💻</h1>
+<h2>Laptop Services</h2>
+<p>
+Laptop Repair, Software Installation,
+Formatting, Hardware Upgrades,
+Chip-Level Servicing and Maintenance.
+</p>
+</div>
+
+<div class="card">
+<h1>🌐</h1>
+<h2>Internet Services</h2>
+<p>
+Passport Applications, PAN Card,
+Aadhaar Updates, Voter ID Services,
+Government and Online Applications.
+</p>
+</div>
+
+<div class="card">
+<h1>✈️</h1>
+<h2>Travel Booking</h2>
+<p>
+Flight Tickets, Train Tickets,
+Bus Reservations and Travel Assistance.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<section class="section gray">
+
+<h2 class="glow">Customer Reviews</h2>
+
+<div class="container">
+
+<div class="grid">
+
+<div class="card">
+<h1>⭐⭐⭐⭐⭐</h1>
+<p>Excellent laptop repair service and quick support.</p>
+</div>
+
+<div class="card">
+<h1>⭐⭐⭐⭐⭐</h1>
+<p>Best Xerox and printing services with affordable prices.</p>
+</div>
+
+<div class="card">
+<h1>⭐⭐⭐⭐⭐</h1>
+<p>Fast online applications and ticket booking services.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="location">
+
+<h2 class="glow">Visit Our Shop</h2>
+
+<p style="margin-top:20px;color:#cccccc;">
+Madeena Masjid Complex, Room No: 06<br>
+Estate Near V2 Shopping Mall,<br>
+Madanapalle
+</p>
+
+<br>
+
+<a href="tel:+918374902850" class="btn call">
+📞 +91 8374902850
+</a>
+
+<a href="https://wa.me/918374902850" class="btn whatsapp">
+💬 WhatsApp Us
+</a>
+
+</section>
+
+<section class="section gray" id="contact">
+
+<h2 class="glow">Contact Us</h2>
+
+<form onsubmit="event.preventDefault();alert('Thank you! Your message has been sent.');">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea rows="5" placeholder="How can we help you?" required></textarea>
+
+<button type="submit">
+🚀 Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 INJ Technologies | Premium Xerox, Laptop & Digital Services
+</p>
+
+</footer>
+
+<a href="tel:+918374902850" class="float-btn f-call">📞</a>
+
+<a href="https://wa.me/918374902850" class="float-btn f-whatsapp">💬</a>
+
+</body>
+</html>
